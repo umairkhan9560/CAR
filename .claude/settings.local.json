@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /Users/mac/Desktop/gaadibazaar/app/\\\\\\(public\\\\\\)/cars/\\\\[id\\\\] \\\\ *)"
+    ],
+    "additionalDirectories": [
+      "/Users/mac/Desktop/gaadibazaar/app/(public)/cars"
+    ]
+  }
+}
