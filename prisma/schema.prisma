@@ -1,0 +1,88 @@
+generator client {
+  provider        = "prisma-client-js"
+  output          = "../app/generated/prisma"
+  previewFeatures = ["driverAdapters"]
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Car {
+  id                String        @id @default(cuid())
+  brand             String
+  model             String
+  variant           String?
+  yearOfManufacture Int
+  registrationYear  Int
+  fuelType          FuelType
+  transmission      Transmission
+  engineCC          Int
+  mileageKmpl       Float?
+  kmDriven          Int
+  numberOfOwners    OwnerCount
+  bodyType          BodyType
+  color             String
+  insuranceValid    DateTime?
+  city              String
+  askingPrice       Int
+  sellerName        String
+  sellerPhone       String
+  highlights        String[]
+  images            String[]
+  isVerified        Boolean       @default(false)
+  isFeatured        Boolean       @default(false)
+  status            ListingStatus @default(ACTIVE)
+  viewCount         Int           @default(0)
+  createdAt         DateTime      @default(now())
+  updatedAt         DateTime      @updatedAt
+}
+
+model AdminUser {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  password  String
+  name      String
+  createdAt DateTime @default(now())
+}
+
+enum FuelType {
+  PETROL
+  DIESEL
+  CNG
+  ELECTRIC
+  HYBRID
+}
+
+enum Transmission {
+  MANUAL
+  AUTOMATIC
+  AMT
+  CVT
+  DCT
+}
+
+enum OwnerCount {
+  FIRST
+  SECOND
+  THIRD
+  FOURTH_PLUS
+}
+
+enum BodyType {
+  HATCHBACK
+  SEDAN
+  SUV
+  MUV
+  COUPE
+  CONVERTIBLE
+  PICKUP
+  VAN
+}
+
+enum ListingStatus {
+  ACTIVE
+  SOLD
+  ON_HOLD
+  REMOVED
+}

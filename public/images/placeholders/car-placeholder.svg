@@ -1,0 +1,8 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#F3F4F6"/>
+  <rect x="200" y="220" width="400" height="200" rx="20" fill="#E5E7EB"/>
+  <ellipse cx="270" cy="420" rx="50" ry="50" fill="#D1D5DB"/>
+  <ellipse cx="530" cy="420" rx="50" ry="50" fill="#D1D5DB"/>
+  <rect x="250" y="180" width="300" height="120" rx="15" fill="#D1D5DB"/>
+  <text x="400" y="510" text-anchor="middle" fill="#9CA3AF" font-size="24" font-family="sans-serif">GaadiBazaar</text>
+</svg>
